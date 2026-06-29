@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glassmorphism Generator</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🧊 Glassmorphism Generator</h1>
+        <p>Create modern glass UI effects instantly</p>
+
+        <label>Blur</label>
+        <input type="range" id="blur" min="0" max="30" value="15">
+
+        <label>Opacity</label>
+        <input type="range" id="opacity" min="0.1" max="1" step="0.1" value="0.2">
+
+        <label>Border Color</label>
+        <input type="color" id="borderColor" value="#ffffff">
+
+        <button id="generateBtn">Generate CSS</button>
+
+        <button id="copyBtn">Copy CSS</button>
+
+        <div class="preview" id="preview">
+            Glass Preview Box
+        </div>
+
+        <textarea id="output" readonly></textarea>
+
+    </div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
